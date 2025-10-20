@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Rating_LV</string>
+    <string name="input_name">Enter your text here</string>
+    <string name="ok">GO!</string>
+</resources>
